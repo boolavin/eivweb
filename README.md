@@ -1,6 +1,6 @@
 # eivweb
-English Irregular Verbs Site
+English Irregular Verbs — old site (GitHub Pages)
 
-[Available on Google Play:](https://play.google.com/store/apps/details?id=com.boolawin.eiv)
+- [Privacy Policy](privacy_policy.html)
 
-[Available on AppGallery:](https://appgallery.cloud.huawei.com/marketshare/app/C104126109)
+The apps now have one site: https://boolavin.github.io/ (policy: https://boolavin.github.io/eiv/privacy.html), built by `tool/website.py` in the hub repository (`boolawin_hub`). This page stays until Play Console and the released apps point to the new address; then it becomes a redirect.
